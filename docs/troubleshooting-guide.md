@@ -27,6 +27,7 @@
 3.  Verify IGMP Snooping is enabled on the Switch if using Multicast streams.
 
 ## 2. Using Ping & Traceroute
+> For a full list of commands (IP, Routes, Ports), see: **[Linux Networking Cheat Sheet](linux-networking-commands.md)**
 
 *   **Ping Loopback**: `ping 127.0.0.1` (Tests local NIC)
 *   **Ping Gateway**: `ping 192.168.40.1` (Tests connection to router)

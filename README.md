@@ -28,7 +28,8 @@ industrial-automation-network/
 │   ├── router-configurations.md
 │   ├── security-plan.md
 │   ├── vlan-configuration.md
-│   └── troubleshooting-guide.md
+│   ├── troubleshooting-guide.md
+│   └── linux-networking-commands.md
 │
 ├── diagrams/                   <-- Network Visualization
 │   ├── physical-layout.png
@@ -56,6 +57,7 @@ industrial-automation-network/
 *   Learn about **VLANs** with the "Highway Analogy".
 *   Understand **NAT** with the "Secure Building" concept.
 *   See how **IPs** work with flow diagrams.
+*   Master the terminal with our **[Linux Networking Cheat Sheet](docs/linux-networking-commands.md)**.
 
 ### What is an Industrial Robot?
 A programmable mechanical arm used for tasks like welding, painting, or assembly. In networking terms, it is a critical endpoint that requires low-latency communication.
