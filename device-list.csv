@@ -1,0 +1,39 @@
+Device ID,Device Type,IP Address,Subnet Mask,VLAN,Gateway,Router,Notes
+Main-Router,Router,192.168.1.1,255.255.255.0,N/A,Wan-IP,Core,Central Inter-VLAN Router
+Robot-Router,Router,192.168.10.1,255.255.255.0,10,192.168.1.1,Robot-Isolated,NAT Enabled
+PLC-Router,Router,192.168.20.1,255.255.255.0,20,192.168.1.1,PLC-Isolated,NAT Enabled
+Camera-Router,Router,192.168.30.1,255.255.255.0,30,192.168.1.1,Cam-Isolated,NAT Enabled
+Eng-Router,Router,192.168.40.1,255.255.255.0,40,192.168.1.1,Eng-Isolated,NAT Enabled
+Robot-01,Robot Arm,192.168.10.101,255.255.255.0,10,192.168.10.1,Robot-Isolated,Fanuc R-2000iC
+Robot-02,Robot Arm,192.168.10.102,255.255.255.0,10,192.168.10.1,Robot-Isolated,Fanuc R-2000iC
+Robot-03,Robot Arm,192.168.10.103,255.255.255.0,10,192.168.10.1,Robot-Isolated,Fanuc R-2000iC
+Robot-04,Robot Arm,192.168.10.104,255.255.255.0,10,192.168.10.1,Robot-Isolated,Fanuc R-2000iC
+Robot-05,Robot Arm,192.168.10.105,255.255.255.0,10,192.168.10.1,Robot-Isolated,Fanuc R-2000iC
+Robot-06,Robot Arm,192.168.10.106,255.255.255.0,10,192.168.10.1,Robot-Isolated,Kuka KR 60
+Robot-07,Robot Arm,192.168.10.107,255.255.255.0,10,192.168.10.1,Robot-Isolated,Kuka KR 60
+Robot-08,Robot Arm,192.168.10.108,255.255.255.0,10,192.168.10.1,Robot-Isolated,Kuka KR 60
+Robot-09,Robot Arm,192.168.10.109,255.255.255.0,10,192.168.10.1,Robot-Isolated,Kuka KR 60
+Robot-10,Robot Arm,192.168.10.110,255.255.255.0,10,192.168.10.1,Robot-Isolated,Kuka KR 60
+PLC-01,PLC,192.168.20.101,255.255.255.0,20,192.168.20.1,PLC-Isolated,Siemens S7-1500
+PLC-02,PLC,192.168.20.102,255.255.255.0,20,192.168.20.1,PLC-Isolated,Siemens S7-1500
+PLC-03,PLC,192.168.20.103,255.255.255.0,20,192.168.20.1,PLC-Isolated,Siemens S7-1500
+PLC-04,PLC,192.168.20.104,255.255.255.0,20,192.168.20.1,PLC-Isolated,Allen-Bradley ControlLogix
+PLC-05,PLC,192.168.20.105,255.255.255.0,20,192.168.20.1,PLC-Isolated,Allen-Bradley ControlLogix
+PLC-06,PLC,192.168.20.106,255.255.255.0,20,192.168.20.1,PLC-Isolated,Allen-Bradley ControlLogix
+PLC-07,PLC,192.168.20.107,255.255.255.0,20,192.168.20.1,PLC-Isolated,Allen-Bradley ControlLogix
+PLC-08,PLC,192.168.20.108,255.255.255.0,20,192.168.20.1,PLC-Isolated,Allen-Bradley ControlLogix
+PLC-09,PLC,192.168.20.109,255.255.255.0,20,192.168.20.1,PLC-Isolated,Allen-Bradley ControlLogix
+PLC-10,PLC,192.168.20.110,255.255.255.0,20,192.168.20.1,PLC-Isolated,Omron NJ
+PLC-11,PLC,192.168.20.111,255.255.255.0,20,192.168.20.1,PLC-Isolated,Omron NJ
+PLC-12,PLC,192.168.20.112,255.255.255.0,20,192.168.20.1,PLC-Isolated,Omron NJ
+Cam-01,Camera,192.168.30.101,255.255.255.0,30,192.168.30.1,Cam-Isolated,Cognex
+Cam-02,Camera,192.168.30.102,255.255.255.0,30,192.168.30.1,Cam-Isolated,Cognex
+Cam-03,Camera,192.168.30.103,255.255.255.0,30,192.168.30.1,Cam-Isolated,Cognex
+Cam-04,Camera,192.168.30.104,255.255.255.0,30,192.168.30.1,Cam-Isolated,Keyence
+Cam-05,Camera,192.168.30.105,255.255.255.0,30,192.168.30.1,Cam-Isolated,Keyence
+Cam-06,Camera,192.168.30.106,255.255.255.0,30,192.168.30.1,Cam-Isolated,Keyence
+Cam-07,Camera,192.168.30.107,255.255.255.0,30,192.168.30.1,Cam-Isolated,Basler
+Cam-08,Camera,192.168.30.108,255.255.255.0,30,192.168.30.1,Cam-Isolated,Basler
+Cam-09,Camera,192.168.30.109,255.255.255.0,30,192.168.30.1,Cam-Isolated,Basler
+ENG-LAP-01,Laptop,192.168.40.101,255.255.255.0,40,192.168.40.1,Eng-Isolated,Field Engineer A
+ENG-LAP-02,Laptop,192.168.40.102,255.255.255.0,40,192.168.40.1,Eng-Isolated,Field Engineer B

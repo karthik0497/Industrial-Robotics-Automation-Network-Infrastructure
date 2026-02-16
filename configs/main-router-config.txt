@@ -1,0 +1,71 @@
+! Main Industrial Router Configuration (Mock Cisco IOS)
+! Version: 1.0
+! Last Updated: 2024
+!
+hostname Main-Industrial-Router
+!
+! Security: Enable Secret
+enable secret 5 $1$secure$password
+!
+service password-encryption
+!
+! Define VLANs
+vlan 10
+ name ROBOTS
+!
+vlan 20
+ name PLCS
+!
+vlan 30
+ name CAMERAS
+!
+vlan 40
+ name ENGINEERING
+!
+vlan 50
+ name MANAGEMENT
+!
+! Interface Configurations
+!
+interface GigabitEthernet0/0
+ description WAN-UPLINK
+ ip address dhcp
+ ip nat outside
+!
+interface GigabitEthernet0/1.10
+ description GATEWAY-ROBOTS
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+ ip nat inside
+!
+interface GigabitEthernet0/1.20
+ description GATEWAY-PLCS
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ ip nat inside
+!
+interface GigabitEthernet0/1.30
+ description GATEWAY-CAMERAS
+ encapsulation dot1Q 30
+ ip address 192.168.30.1 255.255.255.0
+ ip nat inside
+ access-group BLOCK_CAM_WAN in
+!
+interface GigabitEthernet0/1.40
+ description GATEWAY-ENGINEERING
+ encapsulation dot1Q 40
+ ip address 192.168.40.1 255.255.255.0
+ ip nat inside
+!
+! ACCESS CONTROL LISTS
+!
+! Block Cameras from accessing WAN
+ip access-list extended BLOCK_CAM_WAN
+ deny ip 192.168.30.0 0.0.0.255 any
+ permit ip any any
+!
+! Standard Route
+ip route 0.0.0.0 0.0.0.0 GigabitEthernet0/0 
+!
+end
+write memory

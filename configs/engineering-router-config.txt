@@ -1,0 +1,21 @@
+! Engineering Router Configuration
+! Purpose: Access for Laptops
+!
+hostname Eng-Access-Router
+!
+interface WAN
+ description UPLINK-TO-CORE-VLAN40
+ ip address 192.168.40.2 255.255.255.0
+ gateway 192.168.40.1
+!
+interface LAN
+ description INTERNAL-LAPTOP-NETWORK
+ ip address 192.168.40.1 255.255.255.0
+!
+! DHCP Configuration
+ip dhcp pool ENG-POOL
+ network 192.168.40.0 255.255.255.0
+ default-router 192.168.40.1
+ dns-server 8.8.8.8
+ lease 0 2 0
+!

@@ -1,0 +1,19 @@
+! PLC Isolation Router Configuration
+! Purpose: Manages Traffic for PLCs
+!
+hostname PLC-Cell-Router
+!
+interface WAN
+ description UPLINK-TO-CORE-VLAN20
+ ip address 192.168.20.2 255.255.255.0
+ gateway 192.168.20.1
+!
+interface LAN
+ description INTERNAL-PLC-NETWORK
+ ip address 192.168.20.1 255.255.255.0
+!
+! Security
+block protocol telnet
+allow protocol ssh
+allow protocol https
+!

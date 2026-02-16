@@ -1,0 +1,22 @@
+! Robot Isolation Router Configuration
+! Purpose: Manages Traffic inside the Robotic Cell
+!
+hostname Robot-Cell-Router
+!
+interface WAN
+ description UPLINK-TO-CORE-VLAN10
+ ip address 192.168.10.2 255.255.255.0
+ gateway 192.168.10.1
+!
+interface LAN
+ description INTERNAL-ROBOT-NETWORK
+ ip address 192.168.10.1 255.255.255.0
+!
+! Firewall Rules
+! Allow PLC to Robot (Modbus/EtherNetIP)
+allow port 502
+allow port 44818
+!
+! DHCP Server (Disabled for Robots, Static Only)
+no service dhcp
+!
